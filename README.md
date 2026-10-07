@@ -1,8 +1,5 @@
 # Learn_React 19:
 
-
-## Vision:
-
 Welcome to the **Learning React** repository!  
 This repository is created for **beginners** who want to learn **React.js** step by step in a simple, clear, and practical way.
 
