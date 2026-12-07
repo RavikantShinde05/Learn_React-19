@@ -61,16 +61,25 @@ mkdir learning-react
 cd learning-react
 ```
 
-3️ Install Dependencies
+3️ Create a project:
 ```
-npm init
+npm create vite@latest
+```
+vite is a framework which helps react to create a project quick and keep the packages and tools bundled with the project and use it respectively in a optimize way
 
-npm install
-```
+- after above command various options will be shown to choose like:
+- Give name for the project
+- Install all the npm related dependencies
+- like how to install react ***(javascript + react compiler, or Typescript + react compiler, etc)***
 
 4️ Start the Development Server
 ```
-npm start
+npm run dev
 ```
+5. Close the server :
+```
+ctrl + c
+```
+
 The application will run on:
 👉 http://localhost:port
