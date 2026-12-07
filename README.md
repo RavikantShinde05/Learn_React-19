@@ -31,7 +31,7 @@ By using this repository, you will learn:
 
 ---
 
-## 🛠 Prerequisites
+## Prerequisites
 
 Before starting, make sure you have basic knowledge of:
 
@@ -47,7 +47,7 @@ You should also have the following installed:
 
 ---
 
-## ⚙️ Getting Started
+## Getting Started
 
 Follow these steps to run the project locally:
 
