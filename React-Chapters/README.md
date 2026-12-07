@@ -1,4 +1,6 @@
-# what is react?
+# Chapter 1: introduction to React 19
+
+## what is react?
 
 - react is a library not a framework, as it is all about building user interfaces (web and mobile interfaces).
 - it also focus on doing one speacific thing, whereas the framework tries to handle everything
